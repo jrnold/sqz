@@ -7,6 +7,8 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/quattro-sqz.svg)](#legal)
 [![MSRV: 1.88](https://img.shields.io/badge/MSRV-1.88-blue.svg)](Cargo.toml)
 
+**Status: active.** Maintained and changing.
+
 A Rust library and command-line tool for reading SQZ! compressed spreadsheets (`.WQ!`), the format built into Quattro
 Pro for DOS. It recovers cell values, formula bytecode, and stored formula results.
 
